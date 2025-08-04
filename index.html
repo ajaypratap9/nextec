@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nextec Consultant Services - Digital Transformation Excellence</title>
+    <meta name="description" content="Leading technology consulting firm specializing in digital transformation, cloud solutions, and enterprise modernization">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-animation">
+            <div class="geometric-logo"></div>
+            <div class="loading-text">NEXTEC</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="animated-logo"></div>
+                <span class="logo-text">NEXTEC</span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-page="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-page="about">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link" data-page="services">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#industries" class="nav-link" data-page="industries">Industries</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link" data-page="projects">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-page="contact">Contact Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#careers" class="nav-link" data-page="careers">Careers</a>
+                </li>
+            </ul>
+            
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main id="main-content">
+        
+        <!-- HOME PAGE -->
+        <section id="home" class="page active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="hero-background">
+                    <div class="floating-shape shape-1"></div>
+                    <div class="floating-shape shape-2"></div>
+                    <div class="floating-shape shape-3"></div>
+                    <div class="floating-shape shape-4"></div>
+                </div>
+                
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Empowering Digital Transformation</h1>
+                        <h2 class="hero-subtitle">Through Technology Excellence</h2>
+                        <p class="hero-description">Leading technology consulting firm specializing in digital transformation, cloud solutions, and enterprise modernization</p>
+                        
+                        <div class="hero-buttons">
+                            <button class="btn btn--primary btn--lg hero-btn" onclick="navigateToPage('contact')">
+                                Get Started <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <button class="btn btn--outline btn--lg hero-btn" onclick="navigateToPage('about')">
+                                Learn More <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Years of Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">200+</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Success Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Overview -->
+            <div class="services-overview">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Our Core Services</h2>
+                        <p>Comprehensive technology solutions to drive your business forward</p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>IT Outsourcing</h3>
+                            <p>Scale your development team with skilled professionals</p>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>App Development</h3>
+                            <p>Custom web and mobile applications with modern tech</p>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>AI Automation</h3>
+                            <p>Intelligent automation solutions for business processes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="testimonials-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Client Testimonials</h2>
+                        <p>What our clients say about working with us</p>
+                    </div>
+                    
+                    <div class="testimonials-carousel" id="testimonials-carousel">
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-content">
+                                <div class="testimonial-quote">
+                                    <i class="fas fa-quote-left"></i>
+                                    <p>"Nextec delivered exceptional results, transforming our legacy systems into a modern, scalable platform. Their expertise and professionalism are unmatched."</p>
+                                </div>
+                                <div class="testimonial-author">
+                                    <h4>Rajesh Kumar</h4>
+                                    <p>CTO, TechCorp Solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="testimonial-quote">
+                                    <i class="fas fa-quote-left"></i>
+                                    <p>"The team at Nextec understood our complex requirements and delivered a solution that exceeded our expectations. Highly recommended for any digital transformation project."</p>
+                                </div>
+                                <div class="testimonial-author">
+                                    <h4>Priya Sharma</h4>
+                                    <p>IT Director, FinanceFirst Ltd</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="testimonial-quote">
+                                    <i class="fas fa-quote-left"></i>
+                                    <p>"Working with Nextec was a game-changer for our organization. Their innovative approach and technical excellence helped us achieve our digital goals faster than anticipated."</p>
+                                </div>
+                                <div class="testimonial-author">
+                                    <h4>Michael Chen</h4>
+                                    <p>CEO, HealthPlus Systems</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-dots" id="carousel-dots">
+                        <span class="dot active" onclick="showTestimonial(0)"></span>
+                        <span class="dot" onclick="showTestimonial(1)"></span>
+                        <span class="dot" onclick="showTestimonial(2)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US PAGE -->
+        <section id="about" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>About Nextec Consultant Services</h1>
+                    <p>Driving innovation through technology excellence since 2014</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="container">
+                    <!-- Vision Mission Values -->
+                    <div class="vmv-section">
+                        <div class="vmv-grid">
+                            <div class="vmv-card">
+                                <div class="vmv-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h3>Our Vision</h3>
+                                <p>To be the leading technology consulting partner that transforms businesses through innovative digital solutions</p>
+                            </div>
+                            
+                            <div class="vmv-card">
+                                <div class="vmv-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <h3>Our Mission</h3>
+                                <p>Delivering cutting-edge technology solutions that drive growth, efficiency, and competitive advantage</p>
+                            </div>
+                            
+                            <div class="vmv-card">
+                                <div class="vmv-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h3>Our Values</h3>
+                                <ul>
+                                    <li>Innovation</li>
+                                    <li>Excellence</li>
+                                    <li>Integrity</li>
+                                    <li>Partnership</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Team Section -->
+                    <div class="team-section">
+                        <div class="section-header">
+                            <h2>Leadership Team</h2>
+                            <p>Meet the experts driving our success</p>
+                        </div>
+                        
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <div class="member-avatar">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <h3>Ajay Singh</h3>
+                                <p class="member-position">Founder & CEO</p>
+                                <p class="member-bio">Technology visionary with 15+ years of experience in digital transformation and enterprise solutions</p>
+                            </div>
+                            
+                            <div class="team-member">
+                                <div class="member-avatar">
+                                    <i class="fas fa-user-cog"></i>
+                                </div>
+                                <h3>Sneha Patel</h3>
+                                <p class="member-position">CTO</p>
+                                <p class="member-bio">Technical leader specializing in cloud architecture and emerging technologies</p>
+                            </div>
+                            
+                            <div class="team-member">
+                                <div class="member-avatar">
+                                    <i class="fas fa-user-chart"></i>
+                                </div>
+                                <h3>Rahul Gupta</h3>
+                                <p class="member-position">Head of Consulting</p>
+                                <p class="member-bio">Strategy expert with extensive experience in business process optimization</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES PAGE -->
+        <section id="services" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Our Services</h1>
+                    <p>Comprehensive technology solutions tailored to your business needs</p>
+                </div>
+            </div>
+            
+            <div class="services-content">
+                <div class="container">
+                    <div class="services-detailed-grid">
+                        
+                        <div class="service-detailed-card">
+                            <div class="service-detailed-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="service-detailed-content">
+                                <h3>IT Outsourcing & Staff Augmentation</h3>
+                                <p>Scale your development team with our skilled professionals and reduce operational costs</p>
+                                <ul class="service-benefits">
+                                    <li><i class="fas fa-check"></i> Cost-effective solutions</li>
+                                    <li><i class="fas fa-check"></i> Skilled professionals</li>
+                                    <li><i class="fas fa-check"></i> 24/7 support</li>
+                                    <li><i class="fas fa-check"></i> Flexible engagement models</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detailed-card">
+                            <div class="service-detailed-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="service-detailed-content">
+                                <h3>Web & Mobile App Development</h3>
+                                <p>Custom web and mobile applications built with cutting-edge technologies</p>
+                                <ul class="service-benefits">
+                                    <li><i class="fas fa-check"></i> Responsive design</li>
+                                    <li><i class="fas fa-check"></i> Cross-platform compatibility</li>
+                                    <li><i class="fas fa-check"></i> User-centric approach</li>
+                                    <li><i class="fas fa-check"></i> Modern tech stack</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detailed-card">
+                            <div class="service-detailed-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="service-detailed-content">
+                                <h3>AI & Machine Learning Automation</h3>
+                                <p>Implement intelligent automation solutions to streamline business processes</p>
+                                <ul class="service-benefits">
+                                    <li><i class="fas fa-check"></i> Process automation</li>
+                                    <li><i class="fas fa-check"></i> Predictive analytics</li>
+                                    <li><i class="fas fa-check"></i> Cost reduction</li>
+                                    <li><i class="fas fa-check"></i> Improved efficiency</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detailed-card">
+                            <div class="service-detailed-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <div class="service-detailed-content">
+                                <h3>Cloud Migration & Infrastructure</h3>
+                                <p>Seamless migration to cloud platforms with optimized infrastructure solutions</p>
+                                <ul class="service-benefits">
+                                    <li><i class="fas fa-check"></i> Scalable infrastructure</li>
+                                    <li><i class="fas fa-check"></i> Cost optimization</li>
+                                    <li><i class="fas fa-check"></i> Enhanced security</li>
+                                    <li><i class="fas fa-check"></i> 24/7 monitoring</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detailed-card">
+                            <div class="service-detailed-icon">
+                                <i class="fas fa-digital-tachograph"></i>
+                            </div>
+                            <div class="service-detailed-content">
+                                <h3>Digital Transformation Consulting</h3>
+                                <p>Strategic guidance to modernize business processes and drive digital innovation</p>
+                                <ul class="service-benefits">
+                                    <li><i class="fas fa-check"></i> Strategic roadmap</li>
+                                    <li><i class="fas fa-check"></i> Change management</li>
+                                    <li><i class="fas fa-check"></i> Technology integration</li>
+                                    <li><i class="fas fa-check"></i> ROI optimization</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detailed-card">
+                            <div class="service-detailed-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="service-detailed-content">
+                                <h3>Cybersecurity Solutions</h3>
+                                <p>Comprehensive security strategies to protect your digital assets and data</p>
+                                <ul class="service-benefits">
+                                    <li><i class="fas fa-check"></i> Threat protection</li>
+                                    <li><i class="fas fa-check"></i> Compliance support</li>
+                                    <li><i class="fas fa-check"></i> Risk assessment</li>
+                                    <li><i class="fas fa-check"></i> Incident response</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INDUSTRIES PAGE -->
+        <section id="industries" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Industries We Serve</h1>
+                    <p>Delivering specialized solutions across diverse industry sectors</p>
+                </div>
+            </div>
+            
+            <div class="industries-content">
+                <div class="container">
+                    <div class="industries-grid">
+                        
+                        <div class="industry-card">
+                            <div class="industry-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <h3>Financial Services & Banking</h3>
+                            <p>Digital banking solutions, fintech innovations, and regulatory compliance systems</p>
+                            <div class="industry-cases">
+                                <h4>Use Cases:</h4>
+                                <ul>
+                                    <li>Mobile banking apps</li>
+                                    <li>Risk management systems</li>
+                                    <li>Fraud detection</li>
+                                    <li>Payment gateways</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-card">
+                            <div class="industry-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h3>Healthcare & Life Sciences</h3>
+                            <p>Electronic health records, telemedicine platforms, and medical device integration</p>
+                            <div class="industry-cases">
+                                <h4>Use Cases:</h4>
+                                <ul>
+                                    <li>EHR systems</li>
+                                    <li>Telemedicine platforms</li>
+                                    <li>Medical imaging</li>
+                                    <li>Patient management</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-card">
+                            <div class="industry-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Education & E-learning</h3>
+                            <p>Learning management systems, virtual classrooms, and educational technology</p>
+                            <div class="industry-cases">
+                                <h4>Use Cases:</h4>
+                                <ul>
+                                    <li>LMS platforms</li>
+                                    <li>Virtual classrooms</li>
+                                    <li>Assessment tools</li>
+                                    <li>Student portals</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-card">
+                            <div class="industry-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <h3>E-commerce & Retail</h3>
+                            <p>Online stores, inventory management, and customer experience optimization</p>
+                            <div class="industry-cases">
+                                <h4>Use Cases:</h4>
+                                <ul>
+                                    <li>E-commerce platforms</li>
+                                    <li>Inventory systems</li>
+                                    <li>CRM solutions</li>
+                                    <li>Analytics dashboards</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-card">
+                            <div class="industry-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>Manufacturing & Supply Chain</h3>
+                            <p>IoT integration, predictive maintenance, and supply chain optimization</p>
+                            <div class="industry-cases">
+                                <h4>Use Cases:</h4>
+                                <ul>
+                                    <li>IoT monitoring</li>
+                                    <li>Predictive maintenance</li>
+                                    <li>Supply chain tracking</li>
+                                    <li>Quality control</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="industry-card">
+                            <div class="industry-icon">
+                                <i class="fas fa-landmark"></i>
+                            </div>
+                            <h3>Government & Public Sector</h3>
+                            <p>Digital governance solutions, citizen services, and smart city initiatives</p>
+                            <div class="industry-cases">
+                                <h4>Use Cases:</h4>
+                                <ul>
+                                    <li>Citizen portals</li>
+                                    <li>Smart city solutions</li>
+                                    <li>Digital governance</li>
+                                    <li>Public safety systems</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS PAGE -->
+        <section id="projects" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Our Projects</h1>
+                    <p>Showcasing successful digital transformation initiatives</p>
+                </div>
+            </div>
+            
+            <div class="projects-content">
+                <div class="container">
+                    
+                    <!-- Case Studies -->
+                    <div class="case-studies">
+                        <div class="case-study">
+                            <div class="case-study-header">
+                                <h3>Digital Banking Platform Transformation</h3>
+                                <span class="client-name">Leading Private Bank</span>
+                            </div>
+                            <div class="case-study-content">
+                                <p>Complete digital transformation of legacy banking systems with modern cloud-based architecture</p>
+                                <div class="technologies">
+                                    <h4>Technologies Used:</h4>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">React</span>
+                                        <span class="tech-tag">Node.js</span>
+                                        <span class="tech-tag">AWS</span>
+                                        <span class="tech-tag">MongoDB</span>
+                                    </div>
+                                </div>
+                                <div class="outcome">
+                                    <h4>Outcome:</h4>
+                                    <p>50% reduction in transaction processing time and 40% increase in customer satisfaction</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="case-study">
+                            <div class="case-study-header">
+                                <h3>Healthcare Management System</h3>
+                                <span class="client-name">Multi-Specialty Hospital Chain</span>
+                            </div>
+                            <div class="case-study-content">
+                                <p>Integrated patient management system with telemedicine capabilities</p>
+                                <div class="technologies">
+                                    <h4>Technologies Used:</h4>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">Angular</span>
+                                        <span class="tech-tag">Python</span>
+                                        <span class="tech-tag">PostgreSQL</span>
+                                        <span class="tech-tag">Docker</span>
+                                    </div>
+                                </div>
+                                <div class="outcome">
+                                    <h4>Outcome:</h4>
+                                    <p>30% improvement in patient care efficiency and seamless remote consultations</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="case-study">
+                            <div class="case-study-header">
+                                <h3>E-learning Platform Development</h3>
+                                <span class="client-name">Educational Institution</span>
+                            </div>
+                            <div class="case-study-content">
+                                <p>Comprehensive learning management system with AI-powered personalization</p>
+                                <div class="technologies">
+                                    <h4>Technologies Used:</h4>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">Vue.js</span>
+                                        <span class="tech-tag">Laravel</span>
+                                        <span class="tech-tag">MySQL</span>
+                                        <span class="tech-tag">AI/ML</span>
+                                    </div>
+                                </div>
+                                <div class="outcome">
+                                    <h4>Outcome:</h4>
+                                    <p>60% increase in student engagement and 45% improvement in learning outcomes</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT PAGE -->
+        <section id="contact" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Contact Us</h1>
+                    <p>Get in touch with our team for your next project</p>
+                </div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="container">
+                    <div class="contact-grid">
+                        
+                        <!-- Contact Form -->
+                        <div class="contact-form-section">
+                            <div class="contact-form-container">
+                                <h3>Send Us a Message</h3>
+                                <form id="contact-form" class="contact-form">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Full Name *</label>
+                                        <input type="text" id="name" name="name" class="form-control" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" id="email" name="email" class="form-control" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" id="phone" name="phone" class="form-control">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="company" class="form-label">Company</label>
+                                        <input type="text" id="company" name="company" class="form-control">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="message" class="form-label">Message *</label>
+                                        <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn btn--primary btn--full-width">
+                                        Send Message <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Info -->
+                        <div class="contact-info-section">
+                            <div class="contact-info">
+                                <h3>Get In Touch</h3>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Email</h4>
+                                        <p>ajaysingh91400@gmail.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Address</h4>
+                                        <p>Bharthia, Uttar Pradesh, India</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Business Hours</h4>
+                                        <p>Monday - Friday: 9:00 AM - 6:00 PM IST</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- WhatsApp Contact -->
+                                <div class="whatsapp-contact">
+                                    <h4>Connect on WhatsApp</h4>
+                                    <a href="https://wa.me/639461893950" target="_blank" class="whatsapp-btn">
+                                        <div class="whatsapp-icon">
+                                            <i class="fab fa-whatsapp"></i>
+                                        </div>
+                                        <span>+63 946 189 3950</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAREERS PAGE -->
+        <section id="careers" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Join Our Team</h1>
+                    <p>Build your career with technology leaders</p>
+                </div>
+            </div>
+            
+            <div class="careers-content">
+                <div class="container">
+                    
+                    <!-- Company Culture -->
+                    <div class="culture-section">
+                        <div class="culture-content">
+                            <h2>Why Work With Us?</h2>
+                            <div class="culture-grid">
+                                <div class="culture-item">
+                                    <div class="culture-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <h3>Innovation</h3>
+                                    <p>Work on cutting-edge technologies and innovative projects</p>
+                                </div>
+                                
+                                <div class="culture-item">
+                                    <div class="culture-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <h3>Collaboration</h3>
+                                    <p>Join a team of passionate professionals and experts</p>
+                                </div>
+                                
+                                <div class="culture-item">
+                                    <div class="culture-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <h3>Growth</h3>
+                                    <p>Continuous learning and career advancement opportunities</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Open Positions -->
+                    <div class="positions-section">
+                        <h2>Open Positions</h2>
+                        
+                        <div class="positions-grid">
+                            <div class="position-card">
+                                <div class="position-header">
+                                    <h3>Senior Software Developer</h3>
+                                    <div class="position-meta">
+                                        <span class="department">Engineering</span>
+                                        <span class="location">Remote/Hybrid</span>
+                                        <span class="type">Full-time</span>
+                                    </div>
+                                </div>
+                                <div class="position-requirements">
+                                    <h4>Requirements:</h4>
+                                    <ul>
+                                        <li>5+ years experience</li>
+                                        <li>React/Node.js expertise</li>
+                                        <li>Cloud platforms knowledge</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn--primary" onclick="showApplicationForm('Senior Software Developer')">Apply Now</button>
+                            </div>
+                            
+                            <div class="position-card">
+                                <div class="position-header">
+                                    <h3>Project Manager</h3>
+                                    <div class="position-meta">
+                                        <span class="department">Operations</span>
+                                        <span class="location">Bharthia, UP</span>
+                                        <span class="type">Full-time</span>
+                                    </div>
+                                </div>
+                                <div class="position-requirements">
+                                    <h4>Requirements:</h4>
+                                    <ul>
+                                        <li>PMP certification preferred</li>
+                                        <li>Agile methodology</li>
+                                        <li>Client management experience</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn--primary" onclick="showApplicationForm('Project Manager')">Apply Now</button>
+                            </div>
+                            
+                            <div class="position-card">
+                                <div class="position-header">
+                                    <h3>Business Analyst</h3>
+                                    <div class="position-meta">
+                                        <span class="department">Consulting</span>
+                                        <span class="location">Remote</span>
+                                        <span class="type">Full-time</span>
+                                    </div>
+                                </div>
+                                <div class="position-requirements">
+                                    <h4>Requirements:</h4>
+                                    <ul>
+                                        <li>Business analysis experience</li>
+                                        <li>Requirements gathering</li>
+                                        <li>Documentation skills</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn--primary" onclick="showApplicationForm('Business Analyst')">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Application Modal -->
+    <div id="application-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeApplicationForm()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Apply for <span id="position-title"></span></h3>
+                <button class="modal-close" onclick="closeApplicationForm()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="application-form" class="application-form">
+                    <div class="form-group">
+                        <label for="app-name" class="form-label">Full Name *</label>
+                        <input type="text" id="app-name" name="name" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="app-email" class="form-label">Email Address *</label>
+                        <input type="email" id="app-email" name="email" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="app-phone" class="form-label">Phone Number *</label>
+                        <input type="tel" id="app-phone" name="phone" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="app-experience" class="form-label">Years of Experience *</label>
+                        <select id="app-experience" name="experience" class="form-control" required>
+                            <option value="">Select experience level</option>
+                            <option value="0-2">0-2 years</option>
+                            <option value="3-5">3-5 years</option>
+                            <option value="6-10">6-10 years</option>
+                            <option value="10+">10+ years</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="app-resume" class="form-label">Resume/CV (Optional)</label>
+                        <input type="file" id="app-resume" name="resume" class="form-control" accept=".pdf,.doc,.docx">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="app-cover-letter" class="form-label">Cover Letter *</label>
+                        <textarea id="app-cover-letter" name="coverLetter" class="form-control" rows="5" placeholder="Tell us why you're perfect for this role..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full-width">
+                        Submit Application <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message Modal -->
+    <div id="success-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeSuccessModal()"></div>
+        <div class="modal-content success-modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Message Sent Successfully!</h3>
+            <p id="success-message">Thank you for contacting us. We'll get back to you soon.</p>
+            <button class="btn btn--primary" onclick="closeSuccessModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
